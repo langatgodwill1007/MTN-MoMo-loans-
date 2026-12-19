@@ -1,4 +1,3 @@
-export const config = {
-  runtime: "nodejs",
-  maxDuration: 10,
+module.exports = async function handler(req, res) {
+  // ... your existing handler code ...
 };
